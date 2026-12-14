@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carregando Clube da Saúde Kids...</title>
+    <script>
+      // Força voltar para a pasta principal do jogo se o usuário acessar /docs/ ou subpastas
+      const path = window.location.pathname;
+      if (path.includes('/docs')) {
+        const cleanPath = path.replace(/\/docs(\/.*)?$/, '/');
+        window.location.replace(cleanPath + window.location.search + window.location.hash);
+      } else {
+        window.location.replace('./');
+      }
+    </script>
+    <meta http-equiv="refresh" content="0; url=./" />
+  </head>
+  <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align: center; padding: 40px; background-color: #f0f9ff; color: #0284c7;">
+    <div style="max-width: 400px; margin: 40px auto; background: white; padding: 30px; border-radius: 24px; box-shadow: 0 10px 25px rgba(2, 132, 199, 0.1);">
+      <div style="font-size: 48px; margin-bottom: 12px;">🦷✨</div>
+      <h2 style="font-weight: 800; margin: 0 0 10px 0; color: #0f172a;">Clube da Saúde Kids</h2>
+      <p style="font-size: 14px; color: #64748b; margin-bottom: 20px;">Redirecionando para a página inicial do jogo...</p>
+      <a href="./" style="display: inline-block; background: #0284c7; color: white; padding: 10px 20px; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 14px;">
+        Clique aqui para entrar
+      </a>
+    </div>
+  </body>
+</html>
