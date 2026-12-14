@@ -1,0 +1,6 @@
+{
+  "name": "Clube da Saúde Kids - Mini Escola & Aventura Saudável",
+  "description": "Jogo educativo e interativo de saúde para crianças de 3 a 6 anos com escovação de dentes, nutrição saudável, traçado de letras com voz TTS, músicas infantis e painel escolar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
