@@ -3,6 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <script>
+      // Se aberto no GitHub Pages a partir da raiz (main / root), redireciona para a pasta /docs/ compilada
+      if (window.location.hostname.endsWith('github.io') && !window.location.pathname.includes('/docs')) {
+        const base = window.location.pathname.endsWith('/') ? window.location.pathname : window.location.pathname + '/';
+        window.location.replace(base + 'docs/' + window.location.search + window.location.hash);
+      }
+    </script>
     <title>Clube da Saúde Kids - Mini Escola & Aventura Saudável</title>
     <meta name="description" content="Jogo educativo e interativo de saúde para crianças de 3 a 6 anos com escovação de dentes, nutrição saudável, traçado de letras com voz TTS, músicas infantis e painel escolar." />
     <meta property="og:title" content="Clube da Saúde Kids - Mini Escola & Aventura Saudável" />
@@ -14,6 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="alternate icon" href="./favicon.ico" />
     <link rel="manifest" href="./manifest.json" />
   </head>
   <body class="bg-sky-50 text-slate-800 antialiased select-none font-sans overflow-x-hidden">
